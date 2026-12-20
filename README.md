@@ -30,12 +30,15 @@ Q_{\text{flue}} = \dot{V}_{\text{flue}} \times C_{p,\text{flue}} \times (T_{\tex
 - Evaluated heat recovery from flue gas at 650°C to preheat incoming combustion air from 30°C to a target temperature of 280°C.
 - Quantified the recovered thermal duty and its potential to reduce the primary fuel-gas requirement.
 
-## Key Outcomes (90-Day Simulation Campaign)
-* **Baseline Mean SEC:** 4.29 GJ/tcs
-* **Optimized Mean SEC:** 4.04 GJ/tcs
-* **Projected SEC Reduction:** ~5.85% *(use exact printed console value)*
-* **Average Recuperator Heat Recovered:** ~55.2 GJ/hr *(use exact printed console value)*
-* **Average Excess-Air Trim Saving:** ~20.1 GJ/hr *(use exact printed console value)*
+### Key Outcomes (90-Day Simulation Campaign)
+* **Baseline Mean SEC:** 4.290 GJ/tcs *(selected byproduct fuel-gas units: BF stoves + RHF)*
+* **Optimized Mean SEC:** 4.039 GJ/tcs
+* **Calculated SEC Reduction:** 5.85%
+* **Mean Excess-Air Trim Saving:** 20.167 GJ/hr
+* **Mean Recuperator Heat Recovery:** 55.375 GJ/hr
+* **Mean Total Energy Saving:** 75.543 GJ/hr
+* **Mean Air / Flue-Gas Outlet Temperatures:** 280.0 °C / 515.3 °C *(capped at the 280 °C preheat target; effective ε ≈ 0.40)*
+
 
 
 *Note: Results are model-based estimates derived from synthetic operating data and assumed intervention parameters. They represent projected energy-efficiency improvements, not experimentally validated or actual plant performance.*
