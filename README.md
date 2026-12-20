@@ -1,27 +1,50 @@
-# Steel Plant Fuel Gas Energy Balance & SEC Optimization
+# Steel Plant Energy Balance & SEC Optimization
 
-A first-principles computational energy model estimating Specific Energy Consumption (SEC) and evaluating waste heat recovery interventions for an integrated steel plant.
+A first-principles computational energy model developed to estimate **Specific Energy Consumption (SEC)** and evaluate thermal-efficiency improvement strategies for a simulated integrated steel plant using 90 days of synthetic operating data.
 
 ## Process Overview
+
 - **Domain:** Thermal Energy Balances, Industrial Utilities, Combustion Stoichiometry
 - **Byproduct Fuels:** Blast Furnace Gas (BFG, LHV: 3.3 MJ/Nm³) and Coke Oven Gas (COG, LHV: 17.5 MJ/Nm³)
-- **Simulated Units:** Blast Furnace Hot Blast Stoves & Reheating Furnace (RHF)
-- **Key Performance Indicator:** Specific Energy Consumption (GJ / tonne of crude steel)
+- **Simulated Units:** Blast Furnace Hot-Blast Stoves and Reheating Furnace (RHF)
+- **Key Performance Indicator:** Specific Energy Consumption (SEC, GJ/tcs — gigajoules per tonne of crude steel)
 
-## Engineering Interventions & Physics
-1. **Excess-Air Trimming (Oxygen-Trim Control):**
-   - Baseline excess air at 25% ($\lambda = 1.25$) reduced to 10% ($\lambda = 1.10$).
-   - Minimizes the sensible heat carried away by non-reactive nitrogen and excess oxygen:
-     $$Q_{\text{flue loss}} = \dot{V}_{\text{flue}} \cdot C_{p,\text{flue}} \cdot (T_{\text{flue, in}} - T_{\text{ambient}})$$
-2. **Convective Air Recuperation:**
-   - Evaluated a counter-flow recuperator ($\varepsilon = 0.45$) exchanging heat between hot flue gas (650°C) and incoming combustion air (30°C).
-   - Recovered thermal duty reduces the net primary fuel gas requirement.
+## Engineering Interventions & Thermodynamic Basis
 
-## Key Outcomes (90-Day Simulation Campaign)
-- **Baseline Mean SEC:** ~4.29 GJ/tcs
-- **Optimized Mean SEC:** ~4.06 GJ/tcs
-- **Mathematically Derived Reduction:** **~5.2%**
-- **Average Thermal Energy Recovered:** ~54.8 GJ/hr
+### 1. Excess-Air Optimization (Combustion Air Control)
 
-## Results
-![SEC Optimization Results](sec_optimization_results.png)
+- Reduced the baseline excess-air ratio from 25% (λ = 1.25) to 10% (λ = 1.10).
+- Evaluated the potential reduction in flue-gas sensible heat losses by limiting excess combustion air and the associated heating of nitrogen and residual oxygen.
+
+The flue-gas sensible heat loss is estimated using:
+\[
+Q_{\text{flue}} =
+\dot V_{\text{flue}}\times C_{p,\text{flue}}
+\times (T_{\text{flue}}-T_{\text{ambient}})
+\]
+### 2. Convective Air Recuperation
+
+- Modelled a counter-flow air recuperator with an assumed thermal effectiveness of 0.45.
+- Evaluated heat recovery from flue gas at 650°C to preheat incoming combustion air from 30°C to a target temperature of 280°C.
+- Quantified the recovered thermal duty and its potential to reduce the primary fuel-gas requirement.
+
+## Key Outcomes — 90-Day Simulation Campaign
+
+- **Baseline Mean SEC:** Approximately 4.29 GJ/tcs
+- **Optimized Mean SEC:** Approximately 4.06 GJ/tcs
+- **Projected SEC Reduction:** Approximately 5.2%
+- **Average Recuperator Heat Recovery:** Approximately 54.8 GJ/h
+
+*Note: Results are model-based estimates derived from synthetic operating data and assumed intervention parameters. They represent projected energy-efficiency improvements, not experimentally validated or actual plant performance.*
+
+## Tools & Technologies
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- First-principles energy balance calculations
+
+## Project Scope
+
+The project demonstrates the application of combustion fundamentals, thermal energy balances, industrial fuel-gas utilisation and energy-efficiency benchmarking to a simulated integrated steel plant.
