@@ -17,11 +17,11 @@ A first-principles computational energy model developed to estimate **Specific E
 - Evaluated the potential reduction in flue-gas sensible heat losses by limiting excess combustion air and the associated heating of nitrogen and residual oxygen.
 
 The flue-gas sensible heat loss is estimated using:
-\[
+$$
 Q_{\text{flue}} =
-\dot V_{\text{flue}}\times C_{p,\text{flue}}
+\dot V_{\text{flue}} \times C_{p,\text{flue}}
 \times (T_{\text{flue}}-T_{\text{ambient}})
-\]
+$$
 ### 2. Convective Air Recuperation
 
 - Modelled a counter-flow air recuperator with an assumed thermal effectiveness of 0.45.
